@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fff8">
+  <meta name="description" content="ขั้นตอน Weekly Plan และ JSA ตั้งแต่ Owner, Planner, จป. จนถึง Plant Director">
+  <title>Weekly Plan &amp; JSA — Engineering Workflow</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.birds.min.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div id="vanta-bg" aria-hidden="true"></div>
+  <a class="skip-link" href="#deck">ข้ามไปยังสไลด์</a>
+  <header class="app-header">
+    <a class="brand" href="#slide-overview" data-slide-id="slide-overview" aria-label="กลับไปภาพรวม">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M6 8h20M6 16h12M6 24h20"/><circle cx="23" cy="16" r="3"/></svg></span>
+      <span class="brand-copy"><strong>WEEKLY PLAN <span>&amp;</span> JSA</strong><small>Engineering workflow</small></span>
+    </a>
+    <div class="header-center"><span class="live-indicator" aria-hidden="true"></span> คู่มือปฏิบัติงานประจำสัปดาห์</div>
+    <div class="header-actions">
+      <button class="icon-button" id="fullscreen-button" type="button" aria-label="เปิดเต็มหน้าจอ" title="เต็มหน้าจอ">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4M16 4h4v4M20 16v4h-4M4 16v4h4"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="deck" id="deck" tabindex="-1">
+    <section class="slide is-active" id="slide-overview" aria-labelledby="overview-title" aria-hidden="false">
+      <div class="slide-inner overview-layout">
+        <div class="overview-copy">
+          <div class="section-kicker"><span class="kicker-line"></span> ระบบวางแผนงานประจำสัปดาห์</div>
+          <h1 id="overview-title">งานพร้อม.<br><span>คนพร้อม.</span><br>อนุมัติก่อนเริ่ม.</h1>
+          <p class="hero-description">แนวทางจัดทำ Weekly Plan และ JSA ให้ครบ ตรวจสอบทัน และพร้อมก่อนเข้าปฏิบัติงาน</p>
+          <div class="week-span"><span>พฤหัสบดี</span><i aria-hidden="true"></i><span>ศุกร์</span><b>วงจรเตรียมความพร้อม</b></div>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#slide-workflow" data-slide-id="slide-workflow">ดูภาพรวม Workflow <span aria-hidden="true">↗</span></a>
+            <span class="key-hint"><kbd>←</kbd><kbd>→</kbd> ใช้เลื่อนสไลด์</span>
+          </div>
+          <div class="hero-metrics" aria-label="กำหนดเวลาหลักและเงื่อนไข">
+            <div class="metric"><strong><span class="count-up" data-value="3">0</span></strong><span>กำหนดเวลาหลัก</span></div>
+            <div class="metric"><strong><span>6 / 3</span></strong><span>ชั่วโมงอบรมตามข้อกำหนด</span></div>
+            <div class="metric"><strong><span class="count-up" data-value="1">0</span></strong><span>เป้าหมาย: พร้อมก่อนเริ่มงาน</span></div>
+          </div>
+        </div>
+        <div class="overview-visual" aria-label="เส้นทางเอกสารจาก Owner ถึง Plant Director">
+          <div class="visual-topline"><span>เส้นทางเอกสาร</span><span class="visual-ref">WEEKLY PLAN / JSA</span></div>
+          <div class="route-vertical" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+          <a class="route-stop stop-owner" href="#slide-prepare" data-slide-id="slide-prepare"><span class="stop-icon owner-icon">OW</span><span class="stop-copy"><small>พฤหัสบดี · ก่อน 15.00 น.</small><strong>OWNER</strong><em>จัดเตรียม JSA + รายชื่อ</em></span><span class="stop-link">↗</span></a>
+          <a class="route-stop stop-planner" href="#slide-prepare" data-slide-id="slide-prepare"><span class="stop-icon planner-icon">PL</span><span class="stop-copy"><small>ศุกร์ · ก่อน 12.00 น.</small><strong>PLANNER</strong><em>รวบรวมและส่งให้ จป.</em></span><span class="stop-link">↗</span></a>
+          <a class="route-stop stop-safety" href="#slide-review" data-slide-id="slide-review"><span class="stop-icon safety-icon">จป.</span><span class="stop-copy"><small>ก่อนเสนออนุมัติ</small><strong>SAFETY</strong><em>ตรวจแล้วส่งกลับ Planner</em></span><span class="stop-link">↗</span></a>
+          <a class="route-stop stop-planner-submit" href="#slide-review" data-slide-id="slide-review"><span class="stop-icon planner-icon">PL</span><span class="stop-copy"><small>ศุกร์ · ก่อน 15.00 น.</small><strong>PLANNER</strong><em>เสนอ Weekly Plan</em></span><span class="stop-link">↗</span></a>
+          <a class="route-stop stop-director" href="#slide-review" data-slide-id="slide-review"><span class="stop-icon director-icon">PD</span><span class="stop-copy"><small>ก่อนเริ่มปฏิบัติงาน</small><strong>PLANT DIRECTOR</strong><em>พิจารณาอนุมัติแผน</em></span><span class="stop-link">↗</span></a>
+          <div class="visual-foot"><span>พฤหัสบดี → ศุกร์</span><span>เลือกขั้นตอนเพื่อดูรายละเอียด</span><span class="pulse-dot"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" id="slide-workflow" aria-labelledby="workflow-title" aria-hidden="true">
+      <div class="slide-inner">
+        <div class="slide-heading heading-split">
+          <div><div class="section-kicker"><span class="kicker-line"></span> เส้นทางการทำงาน</div><h2 id="workflow-title">ตรวจครบ.<br>ส่งต่อถูกคน.</h2></div>
+          <p>คลิกแต่ละขั้นเพื่อดูภาพประกอบ บทบาท และกำหนดเวลา</p>
+        </div>
+        <div class="workflow-board">
+          <div class="workflow-rail" aria-label="เลือกขั้นตอน Workflow">
+            <button type="button" class="flow-node is-selected" data-select-stage="owner" aria-pressed="true"><span class="flow-node-role">Owner</span><small>เตรียม JSA</small></button>
+            <span class="connector" aria-hidden="true"><i></i></span>
+            <button type="button" class="flow-node" data-select-stage="planner" aria-pressed="false"><span class="flow-node-role">Planner</span><small>รวบรวม / ส่งตรวจ</small></button>
+            <span class="connector" aria-hidden="true"><i></i></span>
+            <button type="button" class="flow-node" data-select-stage="safety" aria-pressed="false"><span class="flow-node-role">จป.</span><small>ตรวจ / ส่งกลับ</small></button>
+            <span class="connector" aria-hidden="true"><i></i></span>
+            <button type="button" class="flow-node" data-select-stage="planner-submit" aria-pressed="false"><span class="flow-node-role">Planner</span><small>เสนออนุมัติ</small></button>
+            <span class="connector" aria-hidden="true"><i></i></span>
+            <button type="button" class="flow-node" data-select-stage="director" aria-pressed="false"><span class="flow-node-role">Plant Director</span><small>พิจารณาอนุมัติ</small></button>
+          </div>
+          <div class="stage-detail" id="stage-detail" aria-live="polite">
+            <figure class="stage-art" id="stage-art" aria-label="ภาพ Owner จัดเตรียมเอกสาร">
+              <svg viewBox="0 0 260 180" role="img" aria-label="ภาพเอกสาร JSA และรายชื่อผู้ปฏิบัติงาน" xmlns="http://www.w3.org/2000/svg">
+                <rect x="1" y="1" width="258" height="178" rx="4" fill="#e4f0ed"/>
+                <circle cx="217" cy="42" r="18" fill="#c8ded9"/><path d="M200 129c4-23 17-35 37-35s33 12 37 35" transform="translate(-14 0)" fill="#137d78"/>
+                <circle cx="223" cy="68" r="14" fill="#d5a76c"/><path d="M208 66c2-12 9-18 17-18 8 0 14 7 15 17-5-3-10-6-15-10-3 5-9 9-17 11Z" fill="#12313b"/>
+                <rect x="48" y="24" width="112" height="132" rx="3" fill="#fff" stroke="#a9c6c1" stroke-width="2"/><rect x="78" y="17" width="52" height="16" rx="3" fill="#137d78"/>
+                <path d="M67 54h61M67 67h47M67 80h57M67 104h45M67 117h57M67 130h38" stroke="#bfd1ce" stroke-width="3" stroke-linecap="round"/><rect x="61" y="98" width="10" height="10" fill="#e4f0ed" stroke="#137d78"/><path d="m63 103 2 2 4-5" fill="none" stroke="#137d78" stroke-width="1.6"/>
+                <path d="M169 137h32" stroke="#d9b479" stroke-width="2" stroke-dasharray="3 4"/>
+              </svg>
+            </figure>
+            <div class="stage-detail-main"><div class="detail-eyebrow" id="stage-eyebrow">จุดเริ่มต้น · OWNER</div><h3 id="stage-title">เตรียมเอกสารให้พร้อม</h3><p id="stage-description">จัดทำ JSA ตรวจชื่อผู้เข้าปฏิบัติงาน และตรวจลายเซ็นให้ครบก่อนส่ง Planner</p><a id="stage-link" class="text-link" href="#slide-prepare" data-slide-id="slide-prepare">ดูรายละเอียดในสไลด์ <span aria-hidden="true">↗</span></a></div>
+            <div class="stage-detail-side"><span class="deadline-label">กำหนดส่ง</span><strong id="stage-deadline">พฤหัสบดี<br>ก่อน 15.00 น.</strong></div>
+          </div>
+        </div>
+        <div class="urgent-strip"><span class="urgent-mark">!</span><div><strong>มีงานเร่งด่วน?</strong><span>Owner ส่งเอกสารขออนุมัติกับทางโรงงานด้วยตนเอง</span></div><a href="#owner-urgent" data-slide-id="slide-prepare" data-scroll-id="owner-urgent">ดูแนวทาง Urgent Case <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="slide" id="slide-prepare" aria-labelledby="prepare-title" aria-hidden="true">
+      <div class="slide-inner">
+        <div class="slide-heading heading-split">
+          <div><div class="section-kicker"><span class="kicker-line"></span> เตรียมและส่งตรวจ</div><h2 id="prepare-title">Owner เตรียม.<br>Planner ส่งต่อ.</h2></div>
+          <p>จัดข้อมูลให้ครบตั้งแต่ต้น แล้วส่งให้ จป. ตรวจภายในเวลาที่กำหนด</p>
+        </div>
+        <div class="role-columns">
+          <section class="role-panel owner-panel" aria-labelledby="owner-role-title">
+            <div class="role-panel-head"><div><span class="role-tag">OWNER</span><h3 id="owner-role-title">จัดเตรียม JSA</h3></div><div class="deadline-stamp"><small>กำหนดส่ง</small><strong>พฤหัสบดี</strong><span>ก่อน 15.00 น.</span></div></div>
+            <ol class="checklist compact-checklist">
+              <li><span class="check-num">✓</span><div><strong>จัดทำ JSA พร้อมรายชื่อ</strong><p>ระบุผู้เข้าปฏิบัติงานให้ครบ</p></div></li>
+              <li><span class="check-num">✓</span><div><strong>ตรวจความถูกต้องของรายชื่อ</strong><p>ยืนยันข้อมูลก่อนส่ง</p></div></li>
+              <li><span class="check-num">✓</span><div><strong>ตรวจลายเซ็นใน JSA</strong><p>ให้ลงนามครบถ้วน</p></div></li>
+              <li><span class="check-num">✓</span><div><strong>ส่งชุดเอกสารให้ Planner</strong><p>ภายในวันพฤหัสบดีก่อน 15.00 น.</p></div></li>
+            </ol>
+          </section>
+          <section class="role-panel planner-panel" aria-labelledby="planner-role-title">
+            <div class="role-panel-head"><div><span class="role-tag planner-tag">PLANNER</span><h3 id="planner-role-title">รวบรวมและส่งให้ จป.</h3></div><div class="deadline-stamp"><small>กำหนดส่งให้ จป.</small><strong>วันศุกร์</strong><span>ก่อน 12.00 น.</span></div></div>
+            <ol class="checklist compact-checklist">
+              <li><span class="check-num">✓</span><div><strong>รวบรวม JSA จาก Owner</strong><p>รวมเอกสารตามงานใน Weekly Plan</p></div></li>
+              <li><span class="check-num">✓</span><div><strong>ตรวจความครบถ้วนของเอกสาร</strong><p>ตรวจรายการและลายเซ็นก่อนส่ง</p></div></li>
+              <li><span class="check-num">✓</span><div><strong>ส่ง JSA ให้ จป. ตรวจสอบ</strong><p>แนบรายชื่อผู้เข้าปฏิบัติงาน</p></div></li>
+              <li><span class="check-num">✓</span><div><strong>ส่งรายชื่อเช็กประวัติอบรม</strong><p>ดำเนินการภายในวันศุกร์ก่อน 12.00 น.</p></div></li>
+            </ol>
+          </section>
+        </div>
+        <aside class="urgent-card urgent-inline" id="owner-urgent"><div class="urgent-card-head"><span class="urgent-mark">!</span><span>กรณีงานเร่งด่วน</span></div><p><strong>Owner</strong> ส่งเอกสารเพื่อขออนุมัติกับทางโรงงานด้วยตนเอง</p></aside>
+      </div>
+    </section>
+
+    <section class="slide" id="slide-review" aria-labelledby="review-title" aria-hidden="true">
+      <div class="slide-inner">
+        <div class="slide-heading heading-split">
+          <div><div class="section-kicker"><span class="kicker-line"></span> ตรวจสอบและเสนออนุมัติ</div><h2 id="review-title">จป. ตรวจแล้ว<br><span>ส่งกลับ Planner</span></h2></div>
+          <p>ผลตรวจจาก จป. ส่งต่อให้ Planner เพื่อจัดชุดเอกสารและเสนอผู้อำนวยการโรงงาน</p>
+        </div>
+        <div class="handoff-flow">
+          <article class="handoff-card safety-handoff">
+            <span class="handoff-role">จป. / SAFETY</span><h3>ตรวจสอบ JSA<br>และประวัติอบรม</h3>
+            <ul><li>ตรวจความถูกต้องของเอกสาร</li><li>ตรวจคุณสมบัติผู้เข้าปฏิบัติงาน</li><li>ส่งผลตรวจและเอกสารกลับ Planner</li></ul>
+            <div class="training-options"><div><strong>6</strong><span>ชั่วโมง</span></div><span class="training-or">หรือ</span><div><strong>3</strong><span>ชั่วโมง</span></div></div>
+            <small class="handoff-note">ตามข้อกำหนดของโรงงาน</small>
+          </article>
+          <span class="handoff-arrow" aria-hidden="true">→</span>
+          <article class="handoff-card planner-handoff">
+            <span class="handoff-role">PLANNER</span><h3>จัดทำ Weekly Plan<br>พร้อม JSA</h3>
+            <ul><li>รวบรวมเอกสารที่ผ่านการตรวจ</li><li>จัดทำ Weekly Plan แนบ JSA</li><li>เสนอ Plant Director เพื่อพิจารณา</li></ul>
+            <div class="handoff-deadline"><span>กำหนดเสนอ</span><strong>วันศุกร์ ก่อน 15.00 น.</strong></div>
+          </article>
+          <span class="handoff-arrow" aria-hidden="true">→</span>
+          <article class="handoff-card director-handoff">
+            <span class="handoff-role">PLANT DIRECTOR</span><h3>พิจารณา<br>อนุมัติแผน</h3>
+            <div class="approval-stamp" aria-hidden="true"><span>อนุมัติ</span><b>✓</b></div>
+            <p>ให้แล้วเสร็จก่อนเริ่มปฏิบัติงานตาม Weekly Plan</p>
+          </article>
+        </div>
+        <div class="handoff-reminder"><span class="status-dot"></span><strong>ลำดับส่งต่อ:</strong><span>จป. → Planner → Plant Director</span><span class="reminder-rule"></span><span>ตรวจแล้วส่งกลับ ไม่ใช่ขั้นตอนอนุมัติของ จป.</span></div>
+      </div>
+    </section>
+
+    <section class="slide" id="slide-controls" aria-labelledby="controls-title" aria-hidden="true">
+      <div class="slide-inner">
+        <div class="slide-heading heading-split summary-heading">
+          <div><div class="section-kicker"><span class="kicker-line"></span> สรุปกำหนดเวลาและจุดควบคุม</div><h2 id="controls-title">Thursday <span>→</span> Friday</h2></div>
+          <p>ส่งต่อครบตามลำดับ เพื่อให้อนุมัติก่อนเริ่มงาน</p>
+        </div>
+        <div class="summary-layout">
+          <div class="schedule-table-wrap">
+            <table class="schedule-table">
+              <thead><tr><th>ผู้รับผิดชอบ</th><th>กิจกรรมหลัก</th><th>กำหนดเวลา</th></tr></thead>
+              <tbody>
+                <tr><td><span class="table-role role-owner">Owner</span></td><td><strong>ส่ง JSA + รายชื่อ ตรวจเอกสารและลายเซ็น</strong></td><td><span class="table-deadline">พฤหัสบดี &lt; 15.00 น.</span></td></tr>
+                <tr><td><span class="table-role role-planner">Planner</span></td><td><strong>รวบรวมและส่ง JSA + รายชื่อให้ จป.</strong></td><td><span class="table-deadline">ศุกร์ &lt; 12.00 น.</span></td></tr>
+                <tr><td><span class="table-role role-safety">จป.</span></td><td><strong>ตรวจ JSA / ประวัติอบรม แล้วส่งกลับ Planner</strong><small>อบรม 6 ชั่วโมง หรือ 3 ชั่วโมง</small></td><td><span class="table-deadline">ก่อนเสนออนุมัติ</span></td></tr>
+                <tr><td><span class="table-role role-planner">Planner</span></td><td><strong>เสนอ Weekly Plan ต่อ Plant Director</strong></td><td><span class="table-deadline deadline-final">ศุกร์ &lt; 15.00 น.</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <aside class="key-controls">
+            <h3>จุดควบคุมสำคัญ</h3>
+            <p><b>Owner</b> ตรวจ JSA และรายชื่อให้ครบก่อนส่ง</p>
+            <p><b>Planner</b> ส่งเอกสารให้ จป. ภายในกำหนด</p>
+            <p><b>จป.</b> ตรวจคุณสมบัติและส่งผลกลับ Planner</p>
+            <p><b>Planner</b> เสนอ Plant Director ก่อน 15.00 น.</p>
+          </aside>
+        </div>
+        <div class="outcome-band"><div class="outcome-icon" aria-hidden="true">✓</div><div><small>เป้าหมาย</small><strong>เอกสาร JSA และรายชื่อได้รับการตรวจครบถ้วน และผ่านการอนุมัติก่อนเริ่มงาน</strong></div><a href="#slide-overview" data-slide-id="slide-overview">กลับสู่ภาพรวม <span>↗</span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="deck-controls">
+    <div class="footer-label"><span class="footer-mark"></span><span>WEEKLY PLAN &amp; JSA</span></div>
+    <nav class="slide-nav" aria-label="เลือกหน้า">
+      <button class="nav-dot is-active" type="button" data-go="0" aria-label="ภาพรวม" aria-current="step"></button>
+      <button class="nav-dot" type="button" data-go="1" aria-label="Workflow"></button>
+      <button class="nav-dot" type="button" data-go="2" aria-label="เตรียมเอกสาร"></button>
+      <button class="nav-dot" type="button" data-go="3" aria-label="ตรวจและอนุมัติ"></button>
+      <button class="nav-dot" type="button" data-go="4" aria-label="กำหนดเวลาและจุดควบคุม"></button>
+    </nav>
+    <div class="previous-next"><button id="previous-button" type="button" aria-label="หน้าก่อนหน้า" disabled><span>←</span><small>ก่อนหน้า</small></button><button id="next-button" type="button" aria-label="หน้าถัดไป"><small>ถัดไป</small><span>→</span></button></div>
+  </footer>
+</body>
+</html>

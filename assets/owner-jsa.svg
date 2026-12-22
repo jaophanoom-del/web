@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title desc">
+  <title id="title">Owner เตรียมเอกสาร JSA</title>
+  <desc id="desc">วิศวกรหญิงผมยาวมัดหางม้าต่ำถือแฟ้ม JSA ที่มีช่องลงนามสี่ส่วน</desc>
+  <defs>
+    <linearGradient id="scene" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#edf5f2"/>
+      <stop offset="1" stop-color="#dceae7"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#218e84"/>
+      <stop offset="1" stop-color="#0b625f"/>
+    </linearGradient>
+    <filter id="paper-shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#356b64" flood-opacity=".14"/>
+    </filter>
+  </defs>
+  <rect width="360" height="240" rx="8" fill="url(#scene)"/>
+  <path d="M14 202h332" stroke="#c5d9d4" stroke-width="1"/>
+  <circle cx="325" cy="34" r="19" fill="#d1e5df"/>
+  <path d="M314 33h22M325 22v22" stroke="#9fc8bd" stroke-width="1.5"/>
+
+  <g filter="url(#paper-shadow)">
+    <rect x="24" y="27" width="151" height="183" rx="5" fill="#fff" stroke="#b9cec9" stroke-width="1.5"/>
+    <rect x="24" y="27" width="151" height="34" rx="5" fill="#126f69"/>
+    <path d="M24 55v6h151v-6" fill="#126f69"/>
+    <rect x="76" y="20" width="47" height="15" rx="4" fill="#d6e8e3" stroke="#9bbdb6"/>
+    <rect x="37" y="75" width="10" height="10" rx="2" fill="#e7f2ef" stroke="#21877e"/>
+    <path d="m39 80 2.5 2.5 4.5-5" fill="none" stroke="#137d78" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M54 77h105" stroke="#8daaa5" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M54 84h72" stroke="#d0ddda" stroke-width="2" stroke-linecap="round"/>
+    <g fill="#e7f2ef" stroke="#21877e">
+      <rect x="37" y="100" width="9" height="9" rx="1.5"/>
+      <rect x="37" y="127" width="9" height="9" rx="1.5"/>
+      <rect x="37" y="154" width="9" height="9" rx="1.5"/>
+      <rect x="37" y="181" width="9" height="9" rx="1.5"/>
+    </g>
+    <path d="M54 101h104M54 108h56M54 128h104M54 135h66M54 155h104M54 162h48M54 182h104M54 189h61" stroke="#bdcfcb" stroke-width="2" stroke-linecap="round"/>
+    <path d="M145 74h14M145 98h14M145 125h14M145 152h14M145 179h14" stroke="#d5a766" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Shoulder-length hair with a low ponytail -->
+  <path d="M247 78c-13 6-18 20-12 31 5 8 4 18-3 25 12 3 22-3 25-14l9-27Z" fill="#273538"/>
+  <path d="M287 79c14 4 21 14 20 25-1 9 4 14 12 16-3 10-13 15-22 10-10-5-12-17-10-27Z" fill="#303d3e"/>
+  <path d="M246 76c-3-17 4-33 17-41 14-9 35-5 44 9 8 13 5 29-2 40l-10 15-47-4Z" fill="#263436"/>
+  <path d="M258 57c7-13 21-19 34-16 8 2 15 8 18 15-8-2-13-6-18-11-7 8-19 13-34 12Z" fill="#344244"/>
+  <path d="M258 69c0-12 7-20 18-22 5 9 16 14 29 14l-2 27c-1 14-10 24-23 24-13 0-22-11-23-25Z" fill="#d19d78"/>
+  <path d="M256 72c5-2 10-7 13-14 6 7 16 11 28 12" fill="none" stroke="#202c2e" stroke-width="7" stroke-linecap="round"/>
+  <path d="M265 79h3M291 79h3" stroke="#263436" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M280 80v10l-4 3" fill="none" stroke="#ae775e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M273 99c4 4 10 4 14 0" fill="none" stroke="#935d51" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="253" cy="87" r="3" fill="#d19d78"/>
+  <circle cx="299" cy="87" r="3" fill="#d19d78"/>
+
+  <path d="M239 121c8-8 18-12 29-12s22 4 30 12l14 79h-91Z" fill="url(#jacket)"/>
+  <path d="m259 114 10 17 11-17 10 7-14 22h-14l-14-22Z" fill="#f0b75f"/>
+  <path d="m269 131 0 68" stroke="#d5e8e2" stroke-width="2"/>
+  <path d="m257 115 12 14 11-14" fill="none" stroke="#f5fff8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="286" y="153" width="15" height="19" rx="2" fill="#e6f1ee"/>
+  <path d="M289 158h9M289 162h7" stroke="#4a8880" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M232 198h89" stroke="#0a5754" stroke-width="5" stroke-linecap="round" opacity=".3"/>
+</svg>
